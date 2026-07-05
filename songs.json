@@ -1,0 +1,9 @@
+{
+  "artist": {"name":"Temazulu","platform":"Temazulu Music"},
+  "songs": [
+    {"id":"lusuku","title":"Lusuku Lolukhulu","artist":"Temazulu","category":"Worship","price":10,"duration":"--:--","cover":"assets/images/lusuku.jpg","audio":"assets/audio/lusuku.mp3","lyrics":"A worship declaration for the great day of the Lord.","featured":true},
+    {"id":"jesu","title":"Jesu","artist":"Temazulu","category":"Praise","price":10,"duration":"--:--","cover":"assets/images/jesu.jpg","audio":"assets/audio/jesu.mp3","lyrics":"Jesu, the name above every name.","featured":false},
+    {"id":"awungimelanga","title":"Awungimelanga","artist":"Temazulu","category":"Worship","price":10,"duration":"--:--","cover":"assets/images/awungimelanga.jpg","audio":"assets/audio/awungimelanga.mp3","lyrics":"A testimony of God's faithfulness and unfailing help.","featured":false},
+    {"id":"church","title":"We Are The Church","artist":"Temazulu","category":"Ministry","price":10,"duration":"Coming soon","cover":"assets/images/church.jpg","audio":"","lyrics":"A bold declaration of the body of Christ.","featured":false}
+  ]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Temazulu Music — Production Build 2.0</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="tm-header">
+      <button class="brand" data-view="home" aria-label="Home">
+        <span class="brand-mark">TM</span>
+        <span><strong>TEMAZULU</strong><em>MUSIC</em></span>
+      </button>
+      <div class="header-actions">
+        <button class="ghost" data-view="discover">Search</button>
+        <button class="gold-soft" data-view="studio">Artist Studio</button>
+      </div>
+    </header>
+
+    <main id="app" class="view-host"></main>
+
+    <aside class="mini-player" id="miniPlayer" hidden>
+      <img id="miniCover" src="" alt="Current cover">
+      <div>
+        <b id="miniTitle">Now Worshipping</b>
+        <span id="miniArtist">Temazulu</span>
+      </div>
+      <button id="miniPlay" class="round">▶</button>
+      <div class="mini-progress"><span id="miniProgress"></span></div>
+    </aside>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button data-view="home" class="active">⌂<span>Home</span></button>
+      <button data-view="discover">♪<span>Discover</span></button>
+      <button data-view="player">▶<span>Worship</span></button>
+      <button data-view="collection">♡<span>Collection</span></button>
+      <button data-view="profile">●<span>Profile</span></button>
+    </nav>
+  </div>
+
+  <audio id="audio"></audio>
+  <script src="js/app.js"></script>
+</body>
+</html>

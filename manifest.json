@@ -1,0 +1,9 @@
+{
+  "name":"Temazulu Music",
+  "short_name":"Temazulu",
+  "start_url":"index.html",
+  "display":"standalone",
+  "background_color":"#050505",
+  "theme_color":"#d7b45a",
+  "description":"Premium worship music platform by Temazulu"
+}
